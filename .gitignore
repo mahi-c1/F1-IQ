@@ -1,0 +1,11 @@
+.# Node dependencies
+node_modules/
+
+# Python virtual environments and cache
+venv/
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+**/.DS_Store

@@ -1,0 +1,1094 @@
+
+{
+    "topics": [
+        {
+            "topic": "Aero",
+            "id": 0,
+            "subtopics": [
+              {
+                "id": "what-is-topic-aero",
+                "title": "What is Aerodynamics?",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "Aerodynamics is the science of airflow around F1 cars, determining speed and handling characteristics.",
+                    "Every surface, from nose to rear wing, is designed to manipulate air for maximum performance advantage.",
+                    "Modern F1 aerodynamics can generate forces equivalent to turning the car upside down at high speeds."
+                  ],
+                  "image": "images/aerodynamics_overview_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Computational Fluid Dynamics (CFD) and wind tunnels simulate airflow before real-world testing.",
+                    "Teams spend 60-70% of their budget on aerodynamic development and testing.",
+                    "A 1% improvement in aerodynamic efficiency can gain 0.3 seconds per lap on most circuits."
+                  ],
+                  "image": "images/aerodynamics_overview_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Aerodynamic balance affects tire degradation - poor airflow management increases tire wear by 15-20%.",
+                    "Dirty air from leading cars reduces following car's downforce by up to 50% in close racing.",
+                    "Aerodynamic regulations change annually to promote closer racing and safety improvements."
+                  ],
+                  "image": "images/aerodynamics_overview_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "Aerodynamics is the science of _______ around F1 cars, determining speed and handling characteristics.",
+                      "answer": "airflow",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Teams spend _____% of their budget on aerodynamic development and testing.",
+                      "answer": "60-70",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Dirty air from leading cars reduces following car's downforce by up to _____% in close racing.",
+                      "answer": "50",
+                      "difficulty": "hard"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What is the primary benefit of good aerodynamic design in F1?",
+                      "options": [
+                        "Improved fuel economy",
+                        "Maximum performance advantage through controlled airflow",
+                        "Reduced engine wear",
+                        "Better radio communication"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "How much lap time can a 1% improvement in aerodynamic efficiency gain?",
+                      "options": [
+                        "0.1 seconds",
+                        "0.3 seconds",
+                        "0.5 seconds",
+                        "1.0 second"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Modern F1 aerodynamics can generate forces equivalent to turning the car upside down at high speeds.",
+                      "answer": true,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Poor airflow management has no effect on tire wear.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Explain how aerodynamic regulations in F1 serve dual purposes of promoting closer racing and improving safety. Provide specific examples of how rule changes achieve these goals.",
+                    "sample_answer": "Aerodynamic regulations limit downforce and modify wing designs to reduce dirty air effects, allowing cars to follow closer. Safety improvements include mandatory crash structures and restricted floor designs to prevent cars from becoming airborne. For example, the 2022 regulation changes introduced ground effect floors to reduce dirty air while maintaining performance levels.",
+                    "key_points": [
+                      "Dirty air reduction",
+                      "Ground effect implementation",
+                      "Safety structures integration",
+                      "Performance balance maintenance"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "drag",
+                "title": "Drag",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "Drag is the aerodynamic resistance force opposing forward motion, measured in Newtons.",
+                    "At 300 km/h, an F1 car experiences approximately 1,500N of drag force.",
+                    "Reducing drag by 10% can increase top speed by 8-12 km/h on long straights."
+                  ],
+                  "image": "images/drag_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Form drag results from air pressure differences, while induced drag comes from downforce generation.",
+                    "DRS (Drag Reduction System) opens rear wing flaps, reducing drag by 15-20% for overtaking.",
+                    "Surface roughness and small details like mirrors contribute 5-10% of total drag."
+                  ],
+                  "image": "images/drag_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Low-drag packages sacrifice 20-30% downforce for 15-20 km/h higher top speeds on power circuits.",
+                    "Drag coefficient (Cd) for F1 cars ranges from 0.7-1.1, much higher than road cars (0.25-0.35).",
+                    "Teams use flexible bodywork and active aerodynamics within regulations to optimize drag management."
+                  ],
+                  "image": "images/drag_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "At 300 km/h, an F1 car experiences approximately _____N of drag force.",
+                      "answer": "1,500",
+                      "difficulty": "hard"
+                    },
+                    {
+                      "question": "DRS opens rear wing flaps, reducing drag by _____% for overtaking.",
+                      "answer": "15-20",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Drag coefficient (Cd) for F1 cars ranges from _____ to _____.",
+                      "answer": "0.7-1.1",
+                      "difficulty": "hard"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What are the two main types of drag affecting F1 cars?",
+                      "options": [
+                        "Air drag and ground drag",
+                        "Form drag and induced drag",
+                        "Front drag and rear drag",
+                        "Speed drag and cornering drag"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "How much can reducing drag by 10% increase top speed?",
+                      "options": [
+                        "2-4 km/h",
+                        "5-7 km/h",
+                        "8-12 km/h",
+                        "15-20 km/h"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "F1 cars have lower drag coefficients than typical road cars.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Surface roughness and small details contribute 5-10% of total drag.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Analyze the trade-offs teams must consider when choosing between high-downforce and low-drag aerodynamic packages for different circuit types. How do factors like track layout, weather, and race strategy influence these decisions?",
+                    "sample_answer": "Teams must balance downforce for cornering grip against drag for straight-line speed. On power circuits like Monza, low-drag packages sacrifice cornering performance for higher top speeds, crucial for overtaking. High-downforce setups benefit technical circuits like Monaco where cornering speed matters more than top speed. Weather affects this balance - wet conditions favor high-downforce for stability, while strategy considerations include DRS effectiveness and slipstream opportunities.",
+                    "key_points": [
+                      "Circuit-specific requirements",
+                      "Weather impact on setup choice",
+                      "Strategic overtaking considerations",
+                      "Performance trade-off quantification"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "downforce",
+                "title": "Downforce",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "Downforce creates vertical load pushing the car downward, increasing tire grip exponentially.",
+                    "Modern F1 cars generate 1,500-2,000kg of downforce at racing speeds - more than their own weight.",
+                    "Downforce increases with the square of speed: doubling speed creates four times more downforce."
+                  ],
+                  "image": "images/downforce_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Front wing generates 25-30% of total downforce and manages airflow to rear components.",
+                    "Floor and diffuser contribute 60% of downforce through ground effect and Venturi tunnels.",
+                    "Rear wing provides 15-20% of downforce while managing wake flow for following cars."
+                  ],
+                  "image": "images/downforce_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "High-downforce setups allow 20-30% higher cornering speeds but reduce top speed by 15-25 km/h.",
+                    "Downforce distribution (front/rear balance) is adjustable and affects handling characteristics significantly.",
+                    "Optimal downforce varies by track: Monaco requires maximum downforce, Monza needs minimal levels."
+                  ],
+                  "image": "images/downforce_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "Modern F1 cars generate _____-_____kg of downforce at racing speeds.",
+                      "answer": "1,500-2,000",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Floor and diffuser contribute _____% of downforce through ground effect.",
+                      "answer": "60",
+                      "difficulty": "hard"
+                    },
+                    {
+                      "question": "Downforce increases with the _______ of speed.",
+                      "answer": "square",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "Which component generates the most downforce on a modern F1 car?",
+                      "options": [
+                        "Front wing (25-30%)",
+                        "Rear wing (15-20%)",
+                        "Floor and diffuser (60%)",
+                        "Side pods (5%)"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "What happens to downforce when speed is doubled?",
+                      "options": [
+                        "Doubles",
+                        "Triples",
+                        "Quadruples",
+                        "Stays the same"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "hard"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Modern F1 cars can generate more downforce than their own weight.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "All F1 tracks require the same downforce levels for optimal performance.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Describe the relationship between downforce generation and tire performance in F1, including how downforce distribution affects handling balance and tire degradation patterns throughout a race stint.",
+                    "sample_answer": "Downforce increases tire loading, improving grip but also accelerating degradation. Front-heavy downforce distribution creates understeer but preserves rear tires, while rear-heavy setups cause oversteer and higher rear tire wear. Teams must balance maximum grip for qualifying against tire preservation for race distance. Higher downforce allows aggressive cornering but increases energy through tires, affecting compound choice and pit strategy.",
+                    "key_points": [
+                      "Downforce-tire grip relationship",
+                      "Distribution effects on handling",
+                      "Degradation pattern management",
+                      "Strategy implications"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "ground-effect",
+                "title": "Ground Effect",
+                "level": "intermediate",
+                "slide1": {
+                  "bullets": [
+                    "Ground effect accelerates airflow under the car, creating low pressure zones that suck the car to the track.",
+                    "Venturi effect through shaped floor tunnels generates up to 60% of total car downforce.",
+                    "Reintroduced in 2022 to reduce dirty air and enable closer racing between competing cars."
+                  ],
+                  "image": "images/ground_effect_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Ride height critically affects efficiency: 5mm change can alter downforce by 200-300kg at racing speeds.",
+                    "Edge seals and side skirts maximize ground effect by preventing air leakage from tunnel systems.",
+                    "Suspension stiffness must control ride height while maintaining tire contact through track undulations."
+                  ],
+                  "image": "images/ground_effect_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Porpoising occurs when ground effect stalls and recovers cyclically, causing dangerous vertical oscillations.",
+                    "Active suspension is banned, requiring passive solutions for ground effect optimization and control.",
+                    "Floor damage from debris or bottoming severely compromises ground effect performance throughout the race."
+                  ],
+                  "image": "images/ground_effect_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "Venturi effect through shaped floor tunnels generates up to _____% of total car downforce.",
+                      "answer": "60",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "A _____mm ride height change can alter downforce by 200-300kg at racing speeds.",
+                      "answer": "5",
+                      "difficulty": "hard"
+                    },
+                    {
+                      "question": "Ground effect was reintroduced in _____ to reduce dirty air and enable closer racing.",
+                      "answer": "2022",
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What causes porpoising in ground effect cars?",
+                      "options": [
+                        "Engine power fluctuations",
+                        "Tire pressure variations",
+                        "Ground effect stalling and recovering cyclically",
+                        "Brake temperature changes"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "hard"
+                    },
+                    {
+                      "question": "Why were edge seals and side skirts important for ground effect?",
+                      "options": [
+                        "To reduce weight",
+                        "To improve aerodynamics",
+                        "To prevent air leakage from tunnel systems",
+                        "To increase top speed"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Active suspension systems are allowed in modern F1 to optimize ground effect.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Floor damage severely compromises ground effect performance throughout the race.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Evaluate the engineering challenges teams face in optimizing ground effect aerodynamics, particularly addressing the conflict between maximum downforce generation and porpoising prevention. How do teams balance performance with car control?",
+                    "sample_answer": "Teams must optimize floor tunnel design for maximum Venturi effect while maintaining stable airflow. The challenge lies in running low ride heights for peak downforce without triggering porpoising. Solutions include carefully tuned suspension settings, floor flexibility management, and compromise setups that sacrifice peak downforce for consistency. Advanced CFD modeling helps predict stall points, while real-world testing validates simulation data for race-specific optimization.",
+                    "key_points": [
+                      "Venturi tunnel optimization",
+                      "Porpoising prevention strategies",
+                      "Suspension setup compromise",
+                      "CFD vs real-world validation"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "topic": "Chassis",
+            "id": 1,
+            "subtopics": [
+              {
+                "id": "what-is-topic-chassis",
+                "title": "What is a Chassis?",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "The chassis is the car’s central structure, often referred to as the 'monocoque'.",
+                    "It houses the cockpit, and supports the engine, suspension, and aerodynamic bodywork.",
+                    "The chassis must be rigid, lightweight, and capable of withstanding extreme forces at over 300 km/h."
+                  ],
+                  "image": "images/chassis_overview_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Constructed primarily from carbon fiber composites for optimal strength-to-weight ratio.",
+                    "Weighs around 35-45kg but can withstand forces exceeding 40 tonnes during crash tests.",
+                    "Design also ensures ideal weight distribution to maintain handling balance."
+                  ],
+                  "image": "images/chassis_overview_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Must pass FIA crash tests before being approved for racing.",
+                    "Integrates safety features such as deformable crash structures, halo device, and survival cell.",
+                    "Forms the foundation for all performance tuning, as aerodynamics, suspension, and engine depend on chassis layout."
+                  ],
+                  "image": "images/chassis_overview_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "The chassis is often referred to as the car’s ________, housing the cockpit and supporting critical components.",
+                      "answer": "monocoque",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "An F1 chassis weighs around _____-_____kg but can withstand forces over 40 tonnes.",
+                      "answer": "35-45",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Before racing, every F1 chassis must pass rigorous FIA _______ tests.",
+                      "answer": "crash",
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "Why is carbon fiber the primary material for F1 chassis?",
+                      "options": [
+                        "It is cheap and easy to produce",
+                        "It provides the best strength-to-weight ratio",
+                        "It improves engine performance",
+                        "It resists tire wear"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Which of the following is NOT integrated into the chassis?",
+                      "options": [
+                        "Cockpit",
+                        "Halo device",
+                        "Rear suspension mounts",
+                        "Gear ratios"
+                      ],
+                      "correct_answer": 3,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "The chassis must pass FIA crash tests before it can compete in a season.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "The chassis alone accounts for more than half the weight of an F1 car.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Explain why the F1 chassis is considered both a performance component and a safety structure. How do teams balance lightweight design with driver protection?",
+                    "sample_answer": "The chassis acts as the backbone of the car, supporting suspension and aerodynamics while also forming the survival cell that protects the driver. Engineers use carbon fiber to achieve low weight without compromising strength. Safety is enhanced with deformable crash structures, halo integration, and strict FIA crash tests. The balance comes from advanced simulation and layering techniques that place material only where it is most needed.",
+                    "key_points": [
+                      "Dual role: performance + safety",
+                      "Carbon fiber strength-to-weight benefits",
+                      "Crash structures and halo integration",
+                      "Engineering trade-offs in design"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "materials",
+                "title": "Materials and Construction",
+                "level": "intermediate",
+                "slide1": {
+                  "bullets": [
+                    "The chassis is built from carbon fiber composites, often layered with honeycomb structures for strength.",
+                    "Tens of thousands of hand-laid carbon fiber sheets are used per chassis, cured in autoclaves.",
+                    "Teams experiment with resin systems and weave orientations for stiffness optimization."
+                  ],
+                  "image": "images/chassis_materials_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Aluminum and titanium inserts are embedded to mount suspension and power unit.",
+                    "Engine and gearbox are stressed members, directly bolted to the chassis to save weight.",
+                    "Precision manufacturing tolerances ensure aerodynamic and structural integrity."
+                  ],
+                  "image": "images/chassis_materials_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "A single chassis takes over 6,000 hours to design and manufacture.",
+                    "Costs can exceed $1 million per chassis due to complexity and materials.",
+                    "Only a handful of chassis are built per season, each uniquely optimized."
+                  ],
+                  "image": "images/chassis_materials_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "The F1 chassis is primarily built from _______ composites, layered for strength.",
+                      "answer": "carbon fiber",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Suspension and power unit mounts are reinforced with _______ and titanium inserts.",
+                      "answer": "aluminum",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "Approximately how many hours does it take to design and manufacture a single chassis?",
+                      "options": [
+                        "500",
+                        "1,500",
+                        "6,000+",
+                        "12,000+"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "The engine and gearbox are stressed members directly bolted to the chassis.",
+                      "answer": true,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Discuss the role of material science in F1 chassis development. Why are carbon fiber layups, resin choices, and metal inserts so critical to both performance and durability?",
+                    "sample_answer": "Material science ensures that the chassis meets contradictory requirements of lightness and strength. Carbon fiber layups with different weave orientations provide stiffness where needed. Resin systems affect temperature tolerance and impact resistance. Titanium and aluminum inserts handle concentrated loads at suspension and engine mounts. Without precise material engineering, chassis would fail under racing stresses.",
+                    "key_points": [
+                      "Material optimization trade-offs",
+                      "Weave/resin selection importance",
+                      "Metal inserts for load management",
+                      "Balance of durability and weight"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          
+          {
+            "topic": "Power Unit",
+            "id": 2,
+            "subtopics": [
+              {
+                "id": "what-is-topic-powerUnit",
+                "title": "What is a Power Unit?",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "The F1 power unit is the car’s heart, combining the internal combustion engine (ICE) with hybrid energy recovery systems.",
+                    "It delivers over 1,000 horsepower while remaining fuel-efficient and reliable.",
+                    "Strict FIA regulations ensure fairness, cost control, and environmental responsibility."
+                  ],
+                  "image": "images/powerunit_overview_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "The hybrid system includes the MGU-K (Motor Generator Unit - Kinetic) and MGU-H (Motor Generator Unit - Heat).",
+                    "Energy is stored in the Energy Store (ES) battery for deployment during acceleration.",
+                    "A turbocharged 1.6L V6 engine forms the core of the power unit, reaching up to 15,000 RPM."
+                  ],
+                  "image": "images/powerunit_overview_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Each power unit must last multiple races, with penalties for exceeding component limits.",
+                    "Teams constantly balance maximum performance with durability and reliability.",
+                    "Manufacturers like Mercedes, Ferrari, Honda (Red Bull Powertrains), and Renault supply units to multiple teams."
+                  ],
+                  "image": "images/powerunit_overview_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "The F1 power unit combines the internal combustion engine with _______ systems.",
+                      "answer": "hybrid",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "A turbocharged _____L V6 engine is at the core of the F1 power unit.",
+                      "answer": "1.6",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "The MGU-K and MGU-H recover energy from braking and _______.",
+                      "answer": "heat",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What is the maximum RPM of the F1 V6 turbo hybrid engine?",
+                      "options": [
+                        "10,000 RPM",
+                        "12,500 RPM",
+                        "15,000 RPM",
+                        "20,000 RPM"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Which component stores recovered electrical energy for later use?",
+                      "options": [
+                        "MGU-K",
+                        "MGU-H",
+                        "Turbocharger",
+                        "Energy Store (battery)"
+                      ],
+                      "correct_answer": 3,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Power units must last an entire season without replacement.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Hybrid systems in F1 help improve both performance and efficiency.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Discuss why F1 power units are considered both high-performance and efficient. How do hybrid systems contribute to this dual achievement?",
+                    "sample_answer": "F1 power units achieve over 50% thermal efficiency, a benchmark higher than most road cars. The ICE provides raw power, while MGU-K and MGU-H recover otherwise wasted energy from braking and exhaust heat. This recovered energy is stored and deployed strategically, reducing fuel consumption while maintaining peak performance. The hybrid systems enable strong acceleration, energy management strategies, and sustainability improvements.",
+                    "key_points": [
+                      "50%+ thermal efficiency benchmark",
+                      "ICE + hybrid synergy",
+                      "Energy recovery from braking and heat",
+                      "Balance between power and fuel economy"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "components",
+                "title": "Main Components of a Power Unit",
+                "level": "intermediate",
+                "slide1": {
+                  "bullets": [
+                    "Internal Combustion Engine (ICE): A 1.6L V6 turbocharged engine producing ~750hp.",
+                    "MGU-K: Recovers energy under braking and provides ~160hp electric boost.",
+                    "MGU-H: Harvests energy from exhaust gases to reduce turbo lag and recharge battery."
+                  ],
+                  "image": "images/powerunit_components_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Turbocharger: Compresses air into the engine for more efficient combustion.",
+                    "Energy Store (ES): High-voltage lithium-ion battery pack storing up to 4MJ of energy per lap.",
+                    "Control Electronics (CE): Manages power deployment, harvesting, and energy strategy."
+                  ],
+                  "image": "images/powerunit_components_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Combined output exceeds 1,000hp when ICE and hybrid systems work together.",
+                    "Energy deployment is strategically managed for overtakes, defending, and fuel saving.",
+                    "Each component has strict FIA usage limits to reduce costs and increase reliability."
+                  ],
+                  "image": "images/powerunit_components_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "The MGU-K can deliver around _____hp of additional power from energy recovery.",
+                      "answer": "160",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "The Energy Store (ES) can release up to _____MJ of energy per lap.",
+                      "answer": "4",
+                      "difficulty": "hard"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What is the primary function of the MGU-H?",
+                      "options": [
+                        "Recover braking energy",
+                        "Harvest exhaust energy and control turbo lag",
+                        "Store energy in the battery",
+                        "Increase fuel tank capacity"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "The ICE in F1 is a 2.4L V8 engine.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "The combined output of the ICE and hybrid systems can exceed 1,000hp.",
+                      "answer": true,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "How do the different components of the F1 power unit work together to maximize both efficiency and performance during a race?",
+                    "sample_answer": "The ICE provides consistent base power, while the turbocharger ensures efficient combustion. MGU-K and MGU-H recover otherwise wasted energy and deploy it strategically. The ES stores energy, while the CE coordinates deployment for overtaking or fuel saving. Together, the components create a hybrid system that balances raw speed, reliability, and sustainability.",
+                    "key_points": [
+                      "ICE as base power",
+                      "Turbo efficiency",
+                      "MGU-K and MGU-H recovery",
+                      "Energy Store deployment",
+                      "Control Electronics optimization"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "topic": "Tyres",
+            "id": 3,
+            "subtopics": [
+              {
+                "id": "what-is-topic-tyres",
+                "title": "Tyre Basics",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "Tyres are the only contact point between the car and the track, making them the most important performance component.",
+                    "They influence grip, braking distance, acceleration, and cornering speed.",
+                    "Pirelli supplies all F1 tyres, with compounds ranging from soft to hard, plus wet-weather options."
+                  ],
+                  "image": "images/tyres_basics_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Soft tyres provide the most grip and fastest lap times but degrade quickly.",
+                    "Hard tyres are more durable but generate less peak grip.",
+                    "Intermediate and full wet tyres are used in rain to disperse water and prevent aquaplaning."
+                  ],
+                  "image": "images/tyres_basics_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Tyre temperature management is critical: too cold = no grip, too hot = rapid wear.",
+                    "Correct pressure ensures safety, grip, and durability.",
+                    "Tyre strategy and management are key driver and team skills, often deciding race outcomes."
+                  ],
+                  "image": "images/tyres_basics_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "Tyres are the only _______ point between the car and the track.",
+                      "answer": "contact",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Soft tyres provide the most grip but wear out _______.",
+                      "answer": "quickly",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "In wet conditions, F1 cars use _______ and wet tyres to avoid aquaplaning.",
+                      "answer": "intermediate",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "Which factor is most influenced by tyre choice?",
+                      "options": [
+                        "Fuel efficiency",
+                        "Radio communication",
+                        "Grip and handling",
+                        "Engine cooling"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Why are wet tyres designed with deep grooves?",
+                      "options": [
+                        "To look different from slicks",
+                        "To disperse water and prevent aquaplaning",
+                        "To increase durability",
+                        "To reduce rolling resistance"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Hard tyres provide more grip than soft tyres.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Tyre temperature has no effect on performance.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Explain why tyre management is considered one of the most important skills in F1. How can good or bad tyre management influence race results?",
+                    "sample_answer": "Tyres determine grip and pace. Overheating or under-managing them leads to higher degradation, forcing extra pit stops. Drivers who manage tyre wear can extend stints, gain strategic advantages, and maintain consistent lap times. For example, extending tyre life by just a few laps can allow an undercut or overcut strategy to succeed.",
+                    "key_points": [
+                      "Tyres influence pace and consistency",
+                      "Overheating causes faster degradation",
+                      "Good management extends stints",
+                      "Strategic impact on pit stops and race outcome"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "tyre-strategy",
+                "title": "Tyre Strategy",
+                "level": "intermediate",
+                "slide1": {
+                  "bullets": [
+                    "F1 strategy heavily revolves around tyre choice and management.",
+                    "Teams must use at least two different dry compounds in a dry race (rule requirement).",
+                    "Pit stops are timed around tyre degradation, track position, and safety car opportunities."
+                  ],
+                  "image": "images/tyres_strategy_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "The 'undercut' uses fresh tyres to gain time over rivals who pit later.",
+                    "The 'overcut' stays out longer, hoping rivals lose pace on worn tyres.",
+                    "Weather conditions can force dramatic tyre strategy changes mid-race."
+                  ],
+                  "image": "images/tyres_strategy_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Track surface abrasiveness and temperature affect tyre wear rates.",
+                    "Teams monitor tyre degradation via telemetry and plan stints accordingly.",
+                    "A successful tyre strategy can gain 20-30 seconds over a race distance."
+                  ],
+                  "image": "images/tyres_strategy_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "In a dry race, teams must use at least _____ different dry tyre compounds.",
+                      "answer": "two",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "The 'undercut' relies on gaining time with _______ tyres.",
+                      "answer": "fresh",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What factor most affects tyre wear rates?",
+                      "options": [
+                        "Track surface and temperature",
+                        "Fuel tank size",
+                        "Radio signal strength",
+                        "Suspension color"
+                      ],
+                      "correct_answer": 0,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "The overcut involves pitting earlier than your rival to gain track position.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "How do teams decide between attempting an undercut or overcut? Discuss the factors that influence which tyre strategy will be more effective.",
+                    "sample_answer": "Teams analyze lap times, tyre degradation, and track position. If fresh tyres provide a big advantage, the undercut is more effective. If rivals struggle on old tyres or a safety car is likely, the overcut can work. Track layout, pit lane length, and weather also influence the choice.",
+                    "key_points": [
+                      "Lap time gain from fresh tyres",
+                      "Degradation rate of rivals’ tyres",
+                      "Safety car or race conditions",
+                      "Track-specific strategy considerations"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "topic": "Race Strategy",
+            "id": 4,
+            "subtopics": [
+              {
+                "id": "what-is-topic-raceStrategy",
+                "title": "Race Strategy Basics",
+                "level": "beginner",
+                "slide1": {
+                  "bullets": [
+                    "Race strategy is about deciding when to pit, when to push, and how to manage tyres and fuel.",
+                    "It directly affects track position, tyre wear, and overall race performance.",
+                    "Strategies must adapt to track layout, weather conditions, and competitor moves."
+                  ],
+                  "image": "images/strategy_basics_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "1-stop strategies minimize pit time but risk tyre wear.",
+                    "2-stop or 3-stop strategies allow fresher tyres but lose time in pit lane.",
+                    "Undercut: pit earlier for fresh tyres to gain an advantage.",
+                    "Overcut: stay out longer to push hard while rivals are on cold tyres."
+                  ],
+                  "image": "images/strategy_basics_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Safety cars and red flags can completely change planned strategies.",
+                    "Teams run thousands of simulations to prepare multiple race scenarios.",
+                    "Clear communication between drivers and engineers is crucial for adapting strategy mid-race."
+                  ],
+                  "image": "images/strategy_basics_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "An _______ involves pitting earlier to gain time on fresher tyres.",
+                      "answer": "undercut",
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Teams often prepare thousands of _______ before a race to test strategy outcomes.",
+                      "answer": "simulations",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "The number of pit stops depends on balancing tyre wear with lost time in the _______.",
+                      "answer": "pit lane",
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "What is the main trade-off between a 1-stop and 2-stop strategy?",
+                      "options": [
+                        "More radio communication",
+                        "Tyre wear vs pit stop time",
+                        "Fuel consumption vs safety",
+                        "Engine temperature vs aerodynamics"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Why does an overcut sometimes work better than an undercut?",
+                      "options": [
+                        "Tyres never degrade",
+                        "Rivals lose pace on older tyres",
+                        "It reduces pit crew mistakes",
+                        "It saves fuel automatically"
+                      ],
+                      "correct_answer": 1,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Safety cars usually have no effect on race strategy.",
+                      "answer": false,
+                      "difficulty": "easy"
+                    },
+                    {
+                      "question": "Driver-engineer communication is critical for adjusting strategies mid-race.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "Explain how the safety car can completely change race strategy. Give an example of how a team might use it to gain an advantage.",
+                    "sample_answer": "A safety car reduces lap times, effectively giving teams a 'cheap' pit stop since rivals lose less time when the race is neutralized. For example, a team may pit immediately under the safety car to gain track position, while others who delay may lose places. Safety cars can also force teams to abandon original strategies and switch to different compounds.",
+                    "key_points": [
+                      "Safety car = reduced pit stop penalty",
+                      "Strategic pit stop timing",
+                      "Forced adaptation to tyre choice",
+                      "Potential to gain track position"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "advanced-strategy",
+                "title": "Advanced Race Strategy",
+                "level": "intermediate",
+                "slide1": {
+                  "bullets": [
+                    "Fuel management: although F1 cars are fuel-limited, teams must optimize fuel burn rates.",
+                    "ERS (Energy Recovery System) deployment is part of strategy, crucial for overtaking and defending.",
+                    "Drivers adapt pace to conserve tyres, fuel, and battery for decisive moments."
+                  ],
+                  "image": "images/strategy_advanced_1.png"
+                },
+                "slide2": {
+                  "bullets": [
+                    "Track position often outweighs raw pace — staying ahead can be more important than outright speed.",
+                    "Teams must predict rivals’ strategies in real time to cover undercuts and overcuts.",
+                    "Weather forecasts and radar constantly influence pit stop timing and tyre selection."
+                  ],
+                  "image": "images/strategy_advanced_2.png"
+                },
+                "slide3": {
+                  "bullets": [
+                    "Engine and gearbox wear also influence how aggressively a driver can push.",
+                    "Virtual Safety Car (VSC) rules introduce different time-loss dynamics than a full safety car.",
+                    "Race strategy combines data science, psychology, and split-second decision-making."
+                  ],
+                  "image": "images/strategy_advanced_3.png"
+                },
+                "quiz": {
+                  "fill_in_blank": [
+                    {
+                      "question": "ERS deployment is crucial for both _______ and defending during races.",
+                      "answer": "overtaking",
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "The Virtual Safety Car reduces speed but maintains _______ gaps between cars.",
+                      "answer": "time",
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "multiple_choice": [
+                    {
+                      "question": "Why is track position often more valuable than raw pace?",
+                      "options": [
+                        "It reduces tyre wear",
+                        "It makes pit stops faster",
+                        "It is harder for rivals to overtake in clean air",
+                        "It improves engine reliability"
+                      ],
+                      "correct_answer": 2,
+                      "difficulty": "medium"
+                    }
+                  ],
+                  "true_false": [
+                    {
+                      "question": "Race strategy only involves tyre management and pit stops.",
+                      "answer": false,
+                      "difficulty": "medium"
+                    },
+                    {
+                      "question": "Weather forecasts can have a major impact on pit stop timing and compound choice.",
+                      "answer": true,
+                      "difficulty": "easy"
+                    }
+                  ],
+                  "open_ended": {
+                    "question": "How do modern F1 teams integrate ERS management, weather prediction, and rival strategy analysis into their race strategy? Give an example of when combining these factors could win a race.",
+                    "sample_answer": "Teams use ERS deployment for overtakes at critical track sections, while simultaneously predicting rivals’ pit stops and monitoring weather radar. For instance, saving ERS energy for a lap when rain begins can enable an overtake before switching to wet tyres. Combining predictive models with real-time data allows teams to outmaneuver rivals and seize opportunities.",
+                    "key_points": [
+                      "ERS deployment timing",
+                      "Weather forecast adaptation",
+                      "Predicting rival strategies",
+                      "Integration of multiple factors for advantage"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+    }
+          
+
