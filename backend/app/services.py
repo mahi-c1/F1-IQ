@@ -92,6 +92,8 @@ SECRET_KEY=os.getenv("SECRET_KEY")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", 120))
 ALGORITHM="HS256"
 
+EMAIL_PASS = os.getenv("EMAIL_PASS")
+
 def verify_password(plain_password, hashed_password):
     return pwd_context.verify(plain_password, hashed_password)
 
@@ -150,7 +152,7 @@ def send_email(to_email: str, code: str):
 
 
     email = 'mahichowdhury9078@gmail.com'
-    email_pass = 'luzm hebw exut owlt'
+    email_pass = EMAIL_PASS
 
     html_content = f"""
     <html>
